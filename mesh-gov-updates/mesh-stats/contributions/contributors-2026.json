@@ -1,20 +1,30 @@
 {
   "year": 2026,
-  "unique_count": 35,
+  "unique_count": 43,
   "contributors": [
     {
       "login": "github-actions[bot]",
       "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "commits": 495,
+      "commits": 505,
       "pull_requests": 0,
-      "contributions": 495,
+      "contributions": 505,
       "repositories": [
         {
           "name": "governance",
-          "commits": 494,
+          "commits": 504,
           "pull_requests": 0,
-          "contributions": 494,
+          "contributions": 504,
           "commit_timestamps": [
+            "2026-12-14T06:21:54Z",
+            "2026-12-13T18:58:33Z",
+            "2026-12-13T06:22:41Z",
+            "2026-12-12T08:10:33Z",
+            "2026-12-11T20:42:39Z",
+            "2026-12-11T12:53:21Z",
+            "2026-12-11T08:01:35Z",
+            "2026-12-10T19:29:57Z",
+            "2026-12-09T01:49:30Z",
+            "2026-12-08T04:59:03Z",
             "2026-12-06T22:45:37Z",
             "2026-12-06T13:15:17Z",
             "2026-12-05T22:41:17Z",
@@ -527,16 +537,17 @@
     {
       "login": "lisicky",
       "avatar_url": "https://avatars.githubusercontent.com/u/6154537?v=4",
-      "commits": 424,
-      "pull_requests": 26,
-      "contributions": 450,
+      "commits": 428,
+      "pull_requests": 27,
+      "contributions": 455,
       "repositories": [
         {
           "name": "mesh",
-          "commits": 392,
-          "pull_requests": 21,
-          "contributions": 413,
+          "commits": 393,
+          "pull_requests": 22,
+          "contributions": 415,
           "commit_timestamps": [
+            "2026-12-12T13:43:06Z",
             "2026-11-29T12:50:26Z",
             "2026-11-28T21:37:37Z",
             "2026-11-28T16:46:08Z",
@@ -931,6 +942,7 @@
             "2026-08-02T23:51:03Z"
           ],
           "pr_timestamps": [
+            "2026-12-14T04:38:15Z",
             "2026-11-30T04:23:23Z",
             "2026-11-30T04:18:32Z",
             "2026-11-30T03:50:45Z",
@@ -1010,6 +1022,18 @@
           ]
         },
         {
+          "name": "cardano-js-sdk",
+          "commits": 3,
+          "pull_requests": 0,
+          "contributions": 3,
+          "commit_timestamps": [
+            "2026-12-12T13:44:09Z",
+            "2026-12-12T13:43:22Z",
+            "2026-11-20T18:37:52Z"
+          ],
+          "pr_timestamps": []
+        },
+        {
           "name": "skills",
           "commits": 1,
           "pull_requests": 1,
@@ -1027,14 +1051,14 @@
       "login": "QSchlegel",
       "avatar_url": "https://avatars.githubusercontent.com/u/34195172?v=4",
       "commits": 273,
-      "pull_requests": 170,
-      "contributions": 443,
+      "pull_requests": 176,
+      "contributions": 449,
       "repositories": [
         {
           "name": "multisig",
           "commits": 273,
-          "pull_requests": 170,
-          "contributions": 443,
+          "pull_requests": 176,
+          "contributions": 449,
           "commit_timestamps": [
             "2026-10-10T14:36:08Z",
             "2026-10-10T14:22:18Z",
@@ -1311,6 +1335,12 @@
             "2026-01-09T13:56:11Z"
           ],
           "pr_timestamps": [
+            "2026-12-11T08:43:47Z",
+            "2026-12-11T08:35:24Z",
+            "2026-12-11T08:24:17Z",
+            "2026-12-11T07:59:46Z",
+            "2026-12-07T07:56:08Z",
+            "2026-12-07T07:50:08Z",
             "2026-12-07T07:44:53Z",
             "2026-12-07T07:37:22Z",
             "2026-12-07T07:30:42Z",
@@ -1488,16 +1518,17 @@
     {
       "login": "twwu123",
       "avatar_url": "https://avatars.githubusercontent.com/u/45336147?v=4",
-      "commits": 224,
+      "commits": 225,
       "pull_requests": 28,
-      "contributions": 252,
+      "contributions": 253,
       "repositories": [
         {
           "name": "mesh",
-          "commits": 142,
+          "commits": 143,
           "pull_requests": 20,
-          "contributions": 162,
+          "contributions": 163,
           "commit_timestamps": [
+            "2026-12-14T04:38:14Z",
             "2026-12-06T05:47:48Z",
             "2026-12-06T05:00:32Z",
             "2026-12-06T04:55:12Z",
@@ -2331,16 +2362,18 @@
     {
       "login": "jinglescode",
       "avatar_url": "https://avatars.githubusercontent.com/u/1694368?v=4",
-      "commits": 98,
+      "commits": 100,
       "pull_requests": 29,
-      "contributions": 127,
+      "contributions": 129,
       "repositories": [
         {
           "name": "meshjs.dev",
-          "commits": 26,
+          "commits": 28,
           "pull_requests": 6,
-          "contributions": 32,
+          "contributions": 34,
           "commit_timestamps": [
+            "2026-12-07T11:41:08Z",
+            "2026-12-07T11:40:53Z",
             "2026-12-05T06:42:24Z",
             "2026-12-05T06:42:08Z",
             "2026-12-05T06:41:42Z",
@@ -2751,16 +2784,17 @@
     {
       "login": "actions-user",
       "avatar_url": "https://avatars.githubusercontent.com/u/65916846?v=4",
-      "commits": 48,
+      "commits": 49,
       "pull_requests": 0,
-      "contributions": 48,
+      "contributions": 49,
       "repositories": [
         {
           "name": "governance",
-          "commits": 48,
+          "commits": 49,
           "pull_requests": 0,
-          "contributions": 48,
+          "contributions": 49,
           "commit_timestamps": [
+            "2026-12-08T09:53:48Z",
             "2026-12-01T14:23:06Z",
             "2026-11-24T08:29:43Z",
             "2026-11-17T06:38:29Z",
@@ -2817,16 +2851,19 @@
     {
       "login": "jingleslabs",
       "avatar_url": "https://avatars.githubusercontent.com/u/257196070?v=4",
-      "commits": 39,
-      "pull_requests": 4,
-      "contributions": 43,
+      "commits": 42,
+      "pull_requests": 6,
+      "contributions": 48,
       "repositories": [
         {
           "name": "meshjs.dev",
-          "commits": 30,
-          "pull_requests": 3,
-          "contributions": 33,
+          "commits": 33,
+          "pull_requests": 5,
+          "contributions": 38,
           "commit_timestamps": [
+            "2026-12-07T06:25:36Z",
+            "2026-12-07T06:17:34Z",
+            "2026-12-07T06:17:34Z",
             "2026-12-03T16:28:49Z",
             "2026-12-03T16:28:39Z",
             "2026-12-03T13:11:20Z",
@@ -2859,6 +2896,8 @@
             "2026-12-03T03:47:06Z"
           ],
           "pr_timestamps": [
+            "2026-12-07T11:41:08Z",
+            "2026-12-07T11:40:54Z",
             "2026-12-05T06:42:25Z",
             "2026-12-05T06:42:08Z",
             "2026-12-05T06:41:42Z"
@@ -2883,6 +2922,72 @@
           "pr_timestamps": [
             "2026-12-05T06:42:42Z"
           ]
+        }
+      ]
+    },
+    {
+      "login": "rhyslbw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/303881?v=4",
+      "commits": 48,
+      "pull_requests": 0,
+      "contributions": 48,
+      "repositories": [
+        {
+          "name": "cardano-js-sdk",
+          "commits": 48,
+          "pull_requests": 0,
+          "contributions": 48,
+          "commit_timestamps": [
+            "2026-09-09T16:07:21Z",
+            "2026-09-07T11:09:40Z",
+            "2026-09-07T11:09:33Z",
+            "2026-07-08T12:53:12Z",
+            "2026-07-04T14:06:58Z",
+            "2026-07-04T12:59:39Z",
+            "2026-07-04T11:39:02Z",
+            "2026-07-03T14:12:01Z",
+            "2026-07-03T13:26:31Z",
+            "2026-06-22T14:16:25Z",
+            "2026-06-22T13:25:02Z",
+            "2026-06-22T12:57:34Z",
+            "2026-06-22T09:40:15Z",
+            "2026-06-22T09:38:07Z",
+            "2026-06-20T13:56:28Z",
+            "2026-06-20T13:54:05Z",
+            "2026-06-20T13:52:29Z",
+            "2026-06-20T13:51:14Z",
+            "2026-06-20T13:41:55Z",
+            "2026-06-20T13:06:36Z",
+            "2026-06-20T12:33:26Z",
+            "2026-06-20T09:29:09Z",
+            "2026-06-20T06:32:32Z",
+            "2026-06-20T05:41:58Z",
+            "2026-06-20T05:23:43Z",
+            "2026-06-20T05:13:57Z",
+            "2026-06-19T20:18:45Z",
+            "2026-06-19T16:26:44Z",
+            "2026-06-19T16:25:51Z",
+            "2026-06-19T16:06:42Z",
+            "2026-06-19T16:04:05Z",
+            "2026-06-19T15:38:44Z",
+            "2026-06-19T15:10:23Z",
+            "2026-06-19T15:02:35Z",
+            "2026-06-19T14:50:02Z",
+            "2026-06-19T12:14:15Z",
+            "2026-06-19T11:36:49Z",
+            "2026-06-19T10:31:22Z",
+            "2026-06-19T08:19:37Z",
+            "2026-06-18T23:33:45Z",
+            "2026-06-18T13:52:43Z",
+            "2026-06-18T13:30:08Z",
+            "2026-06-18T10:14:52Z",
+            "2026-06-18T08:56:37Z",
+            "2026-06-17T23:25:20Z",
+            "2026-06-17T11:48:19Z",
+            "2026-06-17T11:24:32Z",
+            "2026-01-30T18:05:08Z"
+          ],
+          "pr_timestamps": []
         }
       ]
     },
@@ -3003,6 +3108,56 @@
             "2026-02-09T17:34:37Z",
             "2026-01-02T00:43:28Z"
           ]
+        }
+      ]
+    },
+    {
+      "login": "AngelCastilloB",
+      "avatar_url": "https://avatars.githubusercontent.com/u/14135358?v=4",
+      "commits": 32,
+      "pull_requests": 0,
+      "contributions": 32,
+      "repositories": [
+        {
+          "name": "cardano-js-sdk",
+          "commits": 32,
+          "pull_requests": 0,
+          "contributions": 32,
+          "commit_timestamps": [
+            "2026-07-08T12:37:49Z",
+            "2026-07-07T07:31:27Z",
+            "2026-07-07T06:57:48Z",
+            "2026-07-06T15:50:12Z",
+            "2026-07-06T15:25:29Z",
+            "2026-07-06T14:32:47Z",
+            "2026-07-06T14:12:17Z",
+            "2026-07-06T13:55:43Z",
+            "2026-07-06T13:36:44Z",
+            "2026-07-06T13:31:21Z",
+            "2026-07-06T13:28:56Z",
+            "2026-07-06T13:17:07Z",
+            "2026-07-06T12:37:23Z",
+            "2026-07-06T12:33:01Z",
+            "2026-07-06T12:32:29Z",
+            "2026-07-06T12:27:55Z",
+            "2026-07-06T12:25:00Z",
+            "2026-07-06T12:21:17Z",
+            "2026-07-06T12:21:17Z",
+            "2026-07-06T12:20:00Z",
+            "2026-07-06T12:20:00Z",
+            "2026-07-06T12:20:00Z",
+            "2026-07-06T12:20:00Z",
+            "2026-07-06T12:20:00Z",
+            "2026-07-06T12:20:00Z",
+            "2026-06-30T08:27:38Z",
+            "2026-06-26T10:50:07Z",
+            "2026-05-27T10:18:47Z",
+            "2026-04-13T12:54:23Z",
+            "2026-04-13T10:23:20Z",
+            "2026-01-15T08:34:04Z",
+            "2026-01-15T04:32:44Z"
+          ],
+          "pr_timestamps": []
         }
       ]
     },
@@ -3216,6 +3371,66 @@
       ]
     },
     {
+      "login": "lace-bot",
+      "avatar_url": "https://avatars.githubusercontent.com/u/127453020?v=4",
+      "commits": 12,
+      "pull_requests": 0,
+      "contributions": 12,
+      "repositories": [
+        {
+          "name": "cardano-js-sdk",
+          "commits": 12,
+          "pull_requests": 0,
+          "contributions": 12,
+          "commit_timestamps": [
+            "2026-09-25T11:32:34Z",
+            "2026-07-08T12:45:23Z",
+            "2026-06-30T08:34:50Z",
+            "2026-06-22T14:29:59Z",
+            "2026-06-19T15:38:28Z",
+            "2026-05-27T10:25:50Z",
+            "2026-04-15T12:21:23Z",
+            "2026-04-13T13:01:25Z",
+            "2026-03-12T10:50:10Z",
+            "2026-02-27T11:55:22Z",
+            "2026-01-30T18:13:36Z",
+            "2026-01-15T08:41:28Z"
+          ],
+          "pr_timestamps": []
+        }
+      ]
+    },
+    {
+      "login": "mkazlauskas",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2457868?v=4",
+      "commits": 12,
+      "pull_requests": 0,
+      "contributions": 12,
+      "repositories": [
+        {
+          "name": "cardano-js-sdk",
+          "commits": 12,
+          "pull_requests": 0,
+          "contributions": 12,
+          "commit_timestamps": [
+            "2026-06-16T08:07:18Z",
+            "2026-06-10T07:21:53Z",
+            "2026-06-10T07:13:01Z",
+            "2026-04-15T12:14:36Z",
+            "2026-04-15T10:50:52Z",
+            "2026-03-12T10:43:20Z",
+            "2026-03-12T07:47:09Z",
+            "2026-03-12T07:45:05Z",
+            "2026-02-26T12:49:31Z",
+            "2026-02-26T06:41:57Z",
+            "2026-02-24T08:15:20Z",
+            "2026-02-23T15:51:50Z"
+          ],
+          "pr_timestamps": []
+        }
+      ]
+    },
+    {
       "login": "josef0xb",
       "avatar_url": "https://avatars.githubusercontent.com/u/58687909?v=4",
       "commits": 9,
@@ -3358,6 +3573,27 @@
             "2026-10-29T12:19:24Z",
             "2026-10-27T10:25:11Z"
           ]
+        }
+      ]
+    },
+    {
+      "login": "mchappell",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7581002?v=4",
+      "commits": 3,
+      "pull_requests": 0,
+      "contributions": 3,
+      "repositories": [
+        {
+          "name": "cardano-js-sdk",
+          "commits": 3,
+          "pull_requests": 0,
+          "contributions": 3,
+          "commit_timestamps": [
+            "2026-09-25T10:25:47Z",
+            "2026-09-25T10:08:51Z",
+            "2026-09-25T08:51:06Z"
+          ],
+          "pr_timestamps": []
         }
       ]
     },
@@ -3549,6 +3785,26 @@
       ]
     },
     {
+      "login": "semsuddin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10119156?v=4",
+      "commits": 2,
+      "pull_requests": 0,
+      "contributions": 2,
+      "repositories": [
+        {
+          "name": "cardano-js-sdk",
+          "commits": 2,
+          "pull_requests": 0,
+          "contributions": 2,
+          "commit_timestamps": [
+            "2026-06-18T10:09:25Z",
+            "2026-01-26T22:17:36Z"
+          ],
+          "pr_timestamps": []
+        }
+      ]
+    },
+    {
       "login": "MoFayaz",
       "avatar_url": "https://avatars.githubusercontent.com/u/55308975?v=4",
       "commits": 0,
@@ -3604,9 +3860,47 @@
           "pr_timestamps": []
         }
       ]
+    },
+    {
+      "login": "mirceahasegan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/105701265?v=4",
+      "commits": 1,
+      "pull_requests": 0,
+      "contributions": 1,
+      "repositories": [
+        {
+          "name": "cardano-js-sdk",
+          "commits": 1,
+          "pull_requests": 0,
+          "contributions": 1,
+          "commit_timestamps": [
+            "2026-09-25T11:26:15Z"
+          ],
+          "pr_timestamps": []
+        }
+      ]
+    },
+    {
+      "login": "bernokl",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6902524?v=4",
+      "commits": 1,
+      "pull_requests": 0,
+      "contributions": 1,
+      "repositories": [
+        {
+          "name": "cardano-js-sdk",
+          "commits": 1,
+          "pull_requests": 0,
+          "contributions": 1,
+          "commit_timestamps": [
+            "2026-01-29T20:11:42Z"
+          ],
+          "pr_timestamps": []
+        }
+      ]
     }
   ],
-  "total_pull_requests": 374,
-  "total_commits": 2192,
-  "total_contributions": 2566
+  "total_pull_requests": 383,
+  "total_commits": 2324,
+  "total_contributions": 2707
 }
